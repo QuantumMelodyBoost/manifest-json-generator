@@ -67,7 +67,7 @@ Once the server is running, open your browser and navigate to `http://localhost:
 
 ### 🔗 Ready to build your manifest?
 
-[![Get Tool](https://img.shields.io/badge/🚀_GET_TOOL-FF416C?style=for-the-badge&logoColor=white)](https://share.google/xzBJwYwlPwS98mzKM)
+[![Get Tool](https://img.shields.io/badge/🚀_GET_TOOL-FF416C?style=for-the-badge&logoColor=white)](https://share.google/0wNCvxsSAEVafOa2g)
 
 </div>
 
@@ -87,7 +87,7 @@ The tool is built with React and uses `sharp` (via an API route) to resize image
 
 ### ⚙️ Need a detailed configuration guide?
 
-[![Setup Guide](https://img.shields.io/badge/📖_VIEW_SETUP_GUIDE-FF4B2B?style=for-the-badge&logoColor=white)](https://share.google/xzBJwYwlPwS98mzKM)
+[![Setup Guide](https://img.shields.io/badge/📖_VIEW_SETUP_GUIDE-FF4B2B?style=for-the-badge&logoColor=white)](https://share.google/0wNCvxsSAEVafOa2g)
 
 </div>
 
@@ -140,7 +140,7 @@ Please read our `CONTRIBUTING.md` for detailed coding standards and testing requ
 
 ### 🚀 Start generating your manifest today
 
-[![Get Started](https://img.shields.io/badge/🚀_GET_STARTED_GUIDE-007ACC?style=for-the-badge&logoColor=white)](https://share.google/xzBJwYwlPwS98mzKM)
+[![Get Started](https://img.shields.io/badge/🚀_GET_STARTED_GUIDE-007ACC?style=for-the-badge&logoColor=white)](https://share.google/0wNCvxsSAEVafOa2g)
 
 <sub>Crafted with precision and ❤️ by the Manifest Json Generator community</sub>
 
